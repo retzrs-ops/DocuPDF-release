@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DocuPDF（PDF 編集ソフト）の説明</title>
+<style>
+  body { font-family: "Yu Gothic UI", "Meiryo", "Hiragino Sans", sans-serif; line-height: 1.8; color: #222; max-width: 860px; margin: 0 auto; padding: 24px; background: #fff; }
+  h1 { font-size: 1.8em; border-bottom: 2px solid #3a6ea5; padding-bottom: 6px; }
+  h2 { font-size: 1.3em; margin-top: 2em; color: #3a6ea5; border-left: 5px solid #3a6ea5; padding-left: 8px; }
+  .lead { font-size: 1.05em; }
+  .dl { display: inline-block; margin: 8px 0 16px; padding: 10px 20px; background: #3a6ea5; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold; }
+  .dl:hover { background: #2d5a88; }
+  .warn { background: #fff7e0; border: 1px solid #e0b84a; padding: 12px 16px; border-radius: 6px; }
+  .note { background: #f3f6fa; border: 1px solid #c8d4e3; padding: 12px 16px; border-radius: 6px; }
+  code { background: #f0f0f0; padding: 1px 5px; border-radius: 3px; }
+  ul li { margin-bottom: 4px; }
+  footer { margin-top: 3em; font-size: 0.9em; color: #666; border-top: 1px solid #ddd; padding-top: 12px; }
+  a { color: #2d5a88; }
+</style>
+</head>
+<body>
+
+<h1>DocuPDF（PDF 編集ソフト）</h1>
+
+<p class="lead">DocuPDF は、Windows で使う PDF の閲覧・編集ソフトです。PDF を独自の形式に変換せず、PDF のまま扱えるように作っています。ページの並べ替えや注釈の書き込みなど、普段の作業をドラッグ中心で行えます。</p>
+
+<p>
+  <a class="dl" href="https://github.com/retzrs-ops/DocuPDF-release/releases/latest">ダウンロード（Releases）</a>
+</p>
+
+<h2>主な機能</h2>
+<ul>
+  <li><strong>デスク</strong>：フォルダをツリーで表示し、縮小表示や一覧表示で PDF を探せます。ドラッグで移動・コピーできます。</li>
+  <li><strong>お気に入り</strong>：よく使うフォルダをツリーの一番上に固定できます。</li>
+  <li><strong>PDF ごとのウインドウ</strong>：デスクと並べて置けます。ページの間へドラッグして差し込めます（別の PDF のページは写しになります。Shift を押すと移動）。</li>
+  <li><strong>一部分のコピー・切り取り・貼り付け</strong>：「範囲」で囲んで Ctrl+C／Ctrl+X／Ctrl+V。切り取りは見えなくするだけで、元の内容はファイルに残ります。</li>
+  <li><strong>注釈</strong>：ペン、マーカー、線、矢印、四角、丸、文字、付箋、日付印、署名を書き込めます。注釈は PDF の標準的な形式で保存されるので、ほかのソフトでも開けます。</li>
+  <li><strong>文字のフォント・太字・斜体</strong>：書き込む文字に、PC に入っている日本語フォントを選べます。</li>
+  <li><strong>重なりの順</strong>：書き込みを前面・背面へ入れ替えられます。</li>
+  <li><strong>バインダー</strong>：複数の PDF を 1 つにまとめられます。中身は普通の PDF です。</li>
+  <li><strong>ページ操作</strong>：並べ替え、回転、削除、差し込み。</li>
+  <li><strong>検索・文字選択・コピー</strong>：Ctrl+F で検索し、文字を選んでコピーできます。</li>
+  <li><strong>フォーム入力、印刷、暗号化 PDF の読み込み</strong>：暗号化された PDF はパスワードを入力して開けます。保存すると暗号は外れます。</li>
+  <li><strong>軽量化</strong>：ファイルサイズを小さくした PDF を、元とは別の名前で作ります。文字や線はそのままで、中の画像だけを粗くする方法（ベクタデータを残す）と、ページ全体を画像にする方法があります。目標のサイズを決めて自動で調整することもできます。</li>
+  <li><strong>表示設定</strong>：画面の色、文字の大きさ、並び順などを変えられます。</li>
+</ul>
+
+<h2>入れ方</h2>
+<ol>
+  <li><strong>setup.exe</strong> をダブルクリックして、画面の指示に従います。</li>
+  <li>または、<strong>DocuPDF.zip</strong> を右クリックして「すべて展開」を選び、できたフォルダの <code>DocuPDF.exe</code> を開きます。ZIP の中から直接開かないでください。</li>
+</ol>
+<p>ダウンロードしたファイルが改ざんされていないか確かめたい場合は、Releases にある <code>SHA256SUMS.txt</code> の値と比べてください。</p>
+
+<h2>起動時の警告について</h2>
+<div class="warn">
+  <p>このソフトには電子署名がありません。そのため、起動時に Windows が「WindowsによってPCが保護されました」などの確認画面を出すことがあります。その場合は、<strong>「詳細情報」→「実行」</strong>を選んでください。</p>
+  <p>会社の PC で起動が止められた場合は、管理担当の方にご相談ください。</p>
+</div>
+
+<h2>利用条件</h2>
+<ul>
+  <li>個人でも業務でも、無料で使えます。費用の支払いや登録は要りません。</li>
+  <li>改造、逆コンパイル、再配布、貸与、販売は認めていません。</li>
+  <li>ソースコードは公開していません。</li>
+  <li>本ソフトは現状のまま提供します。データの消失などについて、作者は責任を負いません。</li>
+  <li>使っている第三者のライブラリやフォントには、それぞれのライセンスが優先します（<a href="https://github.com/retzrs-ops/DocuPDF-release/blob/main/third-party-licenses.txt">第三者ライセンス表示</a>）。</li>
+</ul>
+<p>詳しくは <a href="https://github.com/retzrs-ops/DocuPDF-release/blob/main/terms.txt">利用条件</a> を読んでください。</p>
+
+<h2>まだ確かめていないこと</h2>
+<div class="note">
+  <ul>
+    <li>実際のプリンタでの印刷（確認できた範囲は画面上の操作までです）。</li>
+    <li>JBIG2 形式の画像の表示。</li>
+  </ul>
+</div>
+
+<h2>このソフトについて</h2>
+<p>DocuWorks は他社の製品です。DocuPDF は DocuWorks とは無関係で、提携や推奨もありません。DocuPDF は独自に作ったソフトです。</p>
+
+<footer>
+  <p>DocuPDF 説明ページ ／ <a href="https://github.com/retzrs-ops/DocuPDF-release">リポジトリに戻る</a></p>
+</footer>
+
+</body>
+</html>
