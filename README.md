@@ -22,4 +22,3 @@ setup.exe と DocuPDF.zip は [Releases](https://github.com/retzrs-ops/DocuPDF-r
 
 - 電子署名がないため、起動時に Windows の確認画面が出ることがあります。「詳細情報」→「実行」で起動できます。
 - ソースコードは公開していません。改造と再配布は認めていません（利用条件を参照）。
-- DocuWorks は他社の製品です。DocuPDF とは無関係です。
