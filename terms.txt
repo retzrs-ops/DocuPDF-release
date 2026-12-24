@@ -1,6 +1,4 @@
-# DocuPDF 利用条件（案）
-
-※ 案です。法律の確認は専門家に依頼してください。本人の確定前です。
+# DocuPDF 利用条件
 
 ## 1. ソフトの内容
 DocuPDF（以下「本ソフト」）は、Windows 用の PDF 閲覧・編集ソフトです。配布するのは実行ファイル（setup.exe と DocuPDF.zip）だけです。
@@ -30,4 +28,4 @@ DocuPDF（以下「本ソフト」）は、Windows 用の PDF 閲覧・編集ソ
 日本法を準拠法とします。
 
 ## 9. 連絡先
-（本人が記入）
+お問い合わせは、GitHub の問い合わせ欄（https://github.com/retzrs-ops/DocuPDF-release/issues）へお願いします。Issues への書き込みは誰でも見られます。
